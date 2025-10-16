@@ -1,0 +1,23 @@
+[project]
+name = "ray-examples"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi[standard]>=0.119.0",
+    "langchain-community>=0.3.31",
+    "ray[serve]>=2.50.0",
+    "torch>=2.8.0",
+    "transformers>=4.57.1",
+    "unicorn>=2.1.4",
+    "wikipedia>=1.4.0",
+]
+
+[build-system]
+requires = ["setuptools>=42"]
+build-backend = "setuptools.build_meta"
+
+# New section added here to instruct setuptools to find packages inside src/
+[tool.setuptools.packages.find]
+where = ["src"]
